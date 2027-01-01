@@ -6,7 +6,7 @@
 /*   By: gukumar <gukumar@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/28 21:00:00 by gukumar           #+#    #+#             */
-/*   Updated: 2027/01/01 14:22:05 by gukumar          ###   ########.fr       */
+/*   Updated: 2027/01/01 15:51:06 by gukumar          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -56,7 +56,7 @@ void	assign_indices(t_stack *stack)
 	int		rank;
 
 	if (!stack || stack->size == 0)
-		return (1);
+		return ;
 	cur = stack->top;
 	while (cur)
 	{
