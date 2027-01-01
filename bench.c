@@ -6,13 +6,13 @@
 /*   By: gukumar <gukumar@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/28 21:00:00 by gukumar           #+#    #+#             */
-/*   Updated: 2026/12/28 21:06:34 by gukumar          ###   ########.fr       */
+/*   Updated: 2027/01/01 15:43:00 by gukumar          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-static void	print_percent(double d)
+static void	print_disorder_percent(double d)
 {
 	long	val;
 	long	int_part;
@@ -53,7 +53,7 @@ void	bench_print(t_data *data)
 {
 	if (!data->bench.enabled)
 		return ;
-	print_percent(data->disorder);
+	print_disorder_percent(data->disorder);
 	print_strategy(data->actual_strategy);
 	ft_putstr_fd("[bench] Total operations: ", 2);
 	ft_putnbr_fd(data->bench.total_ops, 2);

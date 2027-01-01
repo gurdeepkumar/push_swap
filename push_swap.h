@@ -6,7 +6,7 @@
 /*   By: gukumar <gukumar@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 13:24:14 by gukumar           #+#    #+#             */
-/*   Updated: 2026/12/28 21:04:51 by gukumar          ###   ########.fr       */
+/*   Updated: 2027/01/01 14:21:43 by gukumar          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -98,7 +98,7 @@ void	rrr(t_data *data, int print_op);
 
 /* Analysis */
 double	compute_disorder(t_stack *stack);
-int		assign_indices(t_stack *stack);
+void	assign_indices(t_stack *stack);
 void	bench_print(t_data *data);
 
 /* Parsing */

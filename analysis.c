@@ -6,7 +6,7 @@
 /*   By: gukumar <gukumar@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/28 21:00:00 by gukumar           #+#    #+#             */
-/*   Updated: 2026/12/28 21:06:15 by gukumar          ###   ########.fr       */
+/*   Updated: 2027/01/01 14:22:05 by gukumar          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -49,7 +49,7 @@ double	compute_disorder(t_stack *stack)
 	return ((double)mistakes / (double)total_pairs);
 }
 
-int	assign_indices(t_stack *stack)
+void	assign_indices(t_stack *stack)
 {
 	t_node	*cur;
 	t_node	*cmp;
@@ -71,5 +71,4 @@ int	assign_indices(t_stack *stack)
 		cur->index = rank;
 		cur = cur->next;
 	}
-	return (1);
 }

@@ -6,7 +6,7 @@
 /*   By: gukumar <gukumar@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/28 21:00:00 by gukumar           #+#    #+#             */
-/*   Updated: 2026/12/28 21:11:57 by gukumar          ###   ########.fr       */
+/*   Updated: 2027/01/01 15:39:19 by gukumar          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -48,44 +48,4 @@ void	sort_simple(t_data *data)
 	sort_three(data);
 	while (data->b.size > 0)
 		pa(data, 1);
-}
-
-static int	is_circular_sorted(t_stack *s)
-{
-	t_node	*cur;
-	int		min_idx;
-	int		count;
-	int		prev_val;
-
-	if (!s || s->size <= 1)
-		return (1);
-	min_idx = get_min_index(s);
-	cur = s->top;
-	while (cur && cur->index != min_idx)
-		cur = cur->next;
-	count = 0;
-	prev_val = cur->value;
-	while (++count < s->size)
-	{
-		cur = cur->next;
-		if (!cur)
-			cur = s->top;
-		if (prev_val > cur->value)
-			return (0);
-		prev_val = cur->value;
-	}
-	return (1);
-}
-
-void	sort_adaptive_low(t_data *data)
-{
-	int	min_idx;
-
-	min_idx = get_min_index(&data->a);
-	if (is_circular_sorted(&data->a))
-	{
-		bring_to_top_a(data, min_idx);
-		return ;
-	}
-	sort_simple(data);
 }
