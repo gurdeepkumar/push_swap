@@ -6,7 +6,7 @@
 /*   By: gukumar <gukumar@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/28 21:00:00 by gukumar           #+#    #+#             */
-/*   Updated: 2027/01/01 15:48:54 by gukumar          ###   ########.fr       */
+/*   Updated: 2027/01/01 15:58:55 by gukumar          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,21 +31,15 @@ static void	bring_to_top_a(t_data *data, int target_idx)
 
 void	sort_simple(t_data *data)
 {
-	int	min_idx;
-
-	if (data->a.size == 2)
-	{
-		if (!stack_is_sorted(&data->a))
-			sa(data, 1);
+	if (data->a.size < 2 || stack_is_sorted(&data->a))
 		return ;
-	}
-	while (data->a.size > 3)
+	while (data->a.size > 2 && !stack_is_sorted(&data->a))
 	{
-		min_idx = get_min_index(&data->a);
-		bring_to_top_a(data, min_idx);
+		bring_to_top_a(data, get_min_index(&data->a));
 		pb(data, 1);
 	}
-	sort_three(data);
+	if (!stack_is_sorted(&data->a))
+		sa(data, 1);
 	while (data->b.size > 0)
 		pa(data, 1);
 }
