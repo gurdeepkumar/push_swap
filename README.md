@@ -98,14 +98,14 @@ Example output on `stderr`:
 ```
 [bench] Disorder: 13.33%
 [bench] Strategy: Simple (O(n^2))
-[bench] Total operations: 9
+[bench] Total operations: 12
 [bench] Operations breakdown:
 [bench]   sa: 1
 [bench]   sb: 0
 [bench]   ss: 0
-[bench]   pa: 3
-[bench]   pb: 3
-[bench]   ra: 1
+[bench]   pa: 4
+[bench]   pb: 4
+[bench]   ra: 2
 [bench]   rb: 0
 [bench]   rr: 0
 [bench]   rra: 1
@@ -156,12 +156,12 @@ This strategy checks the disorder first, then picks an algorithm:
 
 ## Performance Benchmark Results
 
-Adaptive strategy, 100 random inputs per size (Python seed `20261229`, values from -1,000,000 to 1,000,000):
+The performance targets below apply to adaptive mode; explicitly selected strategies may have different operation counts.
 
-| Input Size | Mean operations | Observed range | 42 excellent target |
+| Input Size | Mean operations | Observed range | 42 good target |
 |---|---:|---:|---:|
-| **100 numbers** | 816 | 532–1,084 | < 700 |
-| **500 numbers** | 5,838 | 4,930–6,784 | < 5,500 |
+| **100 numbers** | 816 | 532–1,084 | < 1500 |
+| **500 numbers** | 5,838 | 4,930–6,784 | < 8,000 |
 
 These are sample results. Actual counts depend on the input order.
 

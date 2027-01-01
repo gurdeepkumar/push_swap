@@ -6,7 +6,7 @@
 /*   By: gukumar <gukumar@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/28 21:00:00 by gukumar           #+#    #+#             */
-/*   Updated: 2026/12/28 21:01:15 by gukumar          ###   ########.fr       */
+/*   Updated: 2027/01/01 16:30:12 by gukumar          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -81,26 +81,4 @@ int	get_max_index(t_stack *stack)
 		cur = cur->next;
 	}
 	return (max_idx);
-}
-
-int	*stack_to_array(t_stack *stack)
-{
-	int		*arr;
-	t_node	*cur;
-	int		i;
-
-	if (!stack || stack->size == 0)
-		return (NULL);
-	arr = (int *)malloc(sizeof(int) * stack->size);
-	if (!arr)
-		return (NULL);
-	cur = stack->top;
-	i = 0;
-	while (cur)
-	{
-		arr[i] = cur->value;
-		i++;
-		cur = cur->next;
-	}
-	return (arr);
 }
