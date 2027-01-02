@@ -6,7 +6,7 @@
 /*   By: gukumar <gukumar@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/28 21:00:00 by gukumar           #+#    #+#             */
-/*   Updated: 2026/12/28 21:07:49 by gukumar          ###   ########.fr       */
+/*   Updated: 2027/01/02 12:02:05 by gukumar          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -74,15 +74,8 @@ static void	push_back_to_a(t_data *data)
 void	sort_medium(t_data *data)
 {
 	int	chunk;
-	int	n;
 
-	n = data->a.size;
-	if (n <= 100)
-		chunk = 15;
-	else if (n <= 500)
-		chunk = 30;
-	else
-		chunk = ft_sqrt(n) * 14 / 10;
+	chunk = (ft_sqrt(data->a.size) * 15) / 10;
 	push_chunks_to_b(data, chunk);
 	push_back_to_a(data);
 }
