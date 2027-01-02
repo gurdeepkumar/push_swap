@@ -23,11 +23,7 @@ static t_strategy	get_adaptive_strategy(t_data *data)
 
 static void	sort_dispatch(t_data *data)
 {
-	if (data->a.size <= 3)
-		sort_three(data);
-	else if (data->a.size <= 5)
-		sort_five(data);
-	else if (data->actual_strategy == STRAT_SIMPLE)
+	if (data->actual_strategy == STRAT_SIMPLE)
 		sort_simple(data);
 	else if (data->actual_strategy == STRAT_MEDIUM)
 		sort_medium(data);
@@ -51,8 +47,6 @@ void	sort_stack(t_data *data)
 		data->actual_strategy = get_adaptive_strategy(data);
 	else
 		data->actual_strategy = data->strategy;
-	if (data->a.size <= 5)
-		data->actual_strategy = STRAT_SIMPLE;
 	if (!stack_is_sorted(&data->a))
 		sort_dispatch(data);
 }

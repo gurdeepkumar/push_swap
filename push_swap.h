@@ -6,7 +6,7 @@
 /*   By: gukumar <gukumar@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 13:24:14 by gukumar           #+#    #+#             */
-/*   Updated: 2027/01/01 18:23:35 by gukumar          ###   ########.fr       */
+/*   Updated: 2027/01/01 15:51:56 by gukumar          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -81,6 +81,7 @@ int		stack_is_sorted(t_stack *stack);
 int		get_node_pos(t_stack *stack, int target_index);
 int		get_min_index(t_stack *stack);
 int		get_max_index(t_stack *stack);
+int		*stack_to_array(t_stack *stack);
 
 /* Elementary operations */
 void	sa(t_data *data, int print_op);
@@ -115,8 +116,6 @@ void	ft_error_exit(t_data *data);
 
 /* Sorting algorithms */
 void	sort_stack(t_data *data);
-void	sort_three(t_data *data);
-void	sort_five(t_data *data);
 void	sort_simple(t_data *data);
 void	sort_medium(t_data *data);
 void	sort_complex(t_data *data);

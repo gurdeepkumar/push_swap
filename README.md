@@ -126,8 +126,8 @@ Disorder shows how far stack `a` is from sorted. It is the share of number pairs
 
 ### 2. Implemented Strategies
 
-#### A. Simple Strategy: Small Sort and Selection Sort — $O(n^2)$
-- **How it works**: Inputs of up to 3 values use a dedicated three-value sort. Inputs of 4 or 5 values move the smallest values to `b`, sort the remaining three, and return the values to `a`. Larger inputs use selection sort, rotating the smallest value to the top and pushing it to `b`.
+#### A. Simple Strategy: Selection Sort Adaptation — $O(n^2)$
+- **How it works**: Rotates the smallest value to the top the shortest way and pushes it to `b`. When 3 values remain, it sorts them, then pushes everything back to `a`.
 - **Complexity**: O(n²) moves, O(1) extra space.
 
 #### B. Medium Strategy: Chunk-Based Partitioning — $O(n\sqrt{n})$
