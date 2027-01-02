@@ -115,6 +115,8 @@ void	ft_error_exit(t_data *data);
 
 /* Sorting algorithms */
 void	sort_stack(t_data *data);
+void	sort_three(t_data *data);
+void	sort_five(t_data *data);
 void	sort_simple(t_data *data);
 void	sort_medium(t_data *data);
 void	sort_complex(t_data *data);
