@@ -30,6 +30,7 @@ SRC = main.c \
       analysis.c \
       bench.c \
       algorithms.c \
+      algorithms_small.c \
       algorithms_simple.c \
       algorithms_medium.c \
       algorithms_complex.c
