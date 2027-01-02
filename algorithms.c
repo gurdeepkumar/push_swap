@@ -6,7 +6,7 @@
 /*   By: gukumar <gukumar@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/28 21:00:00 by gukumar           #+#    #+#             */
-/*   Updated: 2027/01/01 15:48:59 by gukumar          ###   ########.fr       */
+/*   Updated: 2027/01/02 13:48:27 by gukumar          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,9 @@ static t_strategy	get_adaptive_strategy(t_data *data)
 
 static void	sort_dispatch(t_data *data)
 {
-	if (data->actual_strategy == STRAT_SIMPLE)
+	if (data->a.size < 6 && data->strategy == STRAT_ADAPTIVE)
+		sort_small(data);
+	else if (data->actual_strategy == STRAT_SIMPLE)
 		sort_simple(data);
 	else if (data->actual_strategy == STRAT_MEDIUM)
 		sort_medium(data);

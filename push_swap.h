@@ -6,7 +6,7 @@
 /*   By: gukumar <gukumar@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 13:24:14 by gukumar           #+#    #+#             */
-/*   Updated: 2027/01/01 15:51:56 by gukumar          ###   ########.fr       */
+/*   Updated: 2027/01/02 14:00:47 by gukumar          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -116,6 +116,7 @@ void	ft_error_exit(t_data *data);
 
 /* Sorting algorithms */
 void	sort_stack(t_data *data);
+void	sort_small(t_data *data);
 void	sort_simple(t_data *data);
 void	sort_medium(t_data *data);
 void	sort_complex(t_data *data);

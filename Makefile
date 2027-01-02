@@ -6,7 +6,7 @@
 #    By: gukumar <gukumar@student.42lisboa.com>     +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/17 13:22:30 by gukumar           #+#    #+#              #
-#    Updated: 2027/01/01 15:51:28 by gukumar          ###   ########.fr        #
+#    Updated: 2027/01/02 14:02:20 by gukumar          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -30,6 +30,7 @@ SRC = main.c \
       analysis.c \
       bench.c \
       algorithms.c \
+	  algorithms_small.c \
       algorithms_simple.c \
       algorithms_medium.c \
       algorithms_complex.c
